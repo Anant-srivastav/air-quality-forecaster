@@ -1,0 +1,6 @@
+[project]
+name = "air-quality-forecaster"
+version = "0.1.0"
+description = "PM2.5 forecasts 24-72h ahead for major world cities, scored live against sensor readings"
+requires-python = ">=3.11"
+dependencies = ["numpy", "pandas", "pyarrow", "requests", "scikit-learn", "torch"]
