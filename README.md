@@ -30,6 +30,13 @@ Average error by forecast day:
 | Gradient boosting | 6.05 | 7.02 | 7.31 |
 | This model | 5.61 | 6.71 | 7.00 |
 
+![Forecast error by hours ahead](results/error_by_horizon.png)
+
+One typical forecast per city: the one with that city's median error, not a
+hand-picked good one.
+
+![Example forecasts](results/example_forecasts.png)
+
 ### Caveats
 
 - **Weather inputs are optimistic.** The backtest feeds every model the weather
@@ -65,4 +72,5 @@ pip install -e .
 python -m aqf.ingest      # download data (about 40,000 small files, cached in data/raw)
 python -m aqf.train       # train; saves models/forecaster.pt
 python -m aqf.evaluate    # backtest; writes results/backtest.json
+python -m aqf.plots       # redraw the charts in results/
 ```
